@@ -1,0 +1,10 @@
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.bak
+*.tmp
+node_modules/
+__pycache__/
+.env
+.env.local
