@@ -18,6 +18,11 @@
 </p>
 
 <p align="center">
+  <b>🤖 AI 用户：</b>直接读 <a href="https://raw.githubusercontent.com/roam-bit/ai-collaboration-notebook/main/AGENTS.md"><code>AGENTS.md</code></a>，一个文件包含完整协议 + 错题本，无需跨文件跳转。<br>
+  <sub>AI assistants: fetch <a href="https://raw.githubusercontent.com/roam-bit/ai-collaboration-notebook/main/AGENTS.md">AGENTS.md</a> directly — all content in one file.</sub>
+</p>
+
+<p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-yellow.svg" alt="License"></a>
   <img src="https://img.shields.io/badge/status-actively_maintained-green" alt="Status">
   <img src="https://img.shields.io/badge/language-中文-blue" alt="Language">
